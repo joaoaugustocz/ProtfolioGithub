@@ -1,4 +1,4 @@
-generated_at: '2026-12-14T18:35:17Z'
+generated_at: '2026-12-21T10:07:32Z'
 traffic_window_days: 14
 items:
 - repo: mpu6050_FastAngles
@@ -86,11 +86,11 @@ items:
   full_name: joaoaugustocz/update-c6
   description: Utilitario para atualizar e diagnosticar firmware do coprocessador
     C6 em ESP32-P4 + C6
-  stars: 1
+  stars: 2
   forks: 0
   primary_language: C++
   pushed_at: '2026-03-18T02:00:38Z'
-  updated_at: '2026-04-02T11:02:16Z'
+  updated_at: '2026-12-17T01:00:45Z'
   traffic:
     available: false
     reason: Resource not accessible by integration
